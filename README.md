@@ -1,4 +1,4 @@
-# ProjectTracker
+# Project Tracker
 
 A small application I built to track my local development projects in one place.
 
